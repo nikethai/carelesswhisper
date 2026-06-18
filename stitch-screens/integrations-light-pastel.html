@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CarelessWhisper Integrations Setup</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "pastel-dark": "#0f0a14",
+                        "pastel-surface": "#1a1421",
+                        "primary-brand": "#6619b3",
+                        "pastel-pink": "#fbcfe8",
+                        "pastel-purple": "#e9d5ff",
+                        "pastel-peach": "#ffedd5",
+                        "pastel-blue": "#e0f2fe",
+                        "pastel-green": "#d1fae5",
+                        "primary-text": "#f8fafc",
+                        "secondary-text": "#94a3b8"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1rem", "2xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --bg-dark: #1a1625;
+            --surface-dark: #251f33;
+        }
+        body {
+            background-color: var(--bg-dark);
+            min-height: 100dvh;
+        }
+        .ios-toggle:checked + .toggle-bg {
+            background-color: #d1fae5;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-dark text-slate-100 font-display min-h-screen antialiased" style="background-color: #0f0a14;">
+<div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden pb-24">
+<div class="flex items-center p-4 pb-2 justify-between border-b border-border-dark bg-background-dark sticky top-0 z-30">
+<h2 class="text-lg font-bold leading-tight flex-1 text-center text-primary">Integrations</h2>
+</div>
+<main class="flex-1 flex flex-col gap-6 p-4">
+<section>
+<h3 class="text-base font-semibold leading-tight pb-4 text-slate-300 text-secondary-text uppercase text-[11px] tracking-widest pl-1">Available Connectors</h3>
+<div class="flex flex-col gap-4">
+<div class="bg-pastel-surface rounded-2xl border border-white/5 overflow-hidden">
+<div class="flex items-center gap-4 px-4 py-4 justify-between border-b border-border-dark">
+<div class="flex items-center gap-3">
+<div class="bg-pastel-dark p-2 rounded-xl size-11 flex items-center justify-center border border-white/5">
+<span class="material-symbols-outlined text-pastel-purple text-2xl">description</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-semibold leading-none mb-1">Obsidian</p>
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-mint"></span>
+<p class="text-text-muted text-xs font-medium">Connected</p>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full w-9 h-9 bg-border-dark hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-pastel-purple text-2xl">settings</span>
+</button>
+<label class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer ios-toggle" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-700 peer-focus:outline-none rounded-full toggle-bg after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full"></div>
+</label>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-4">
+<label class="flex flex-col w-full">
+<p class="text-xs font-semibold leading-normal pb-2 text-text-muted uppercase tracking-wider">Vault Path</p>
+<div class="flex gap-2">
+<input class="form-input flex w-full min-w-0 flex-1 rounded-xl text-primary-text focus:ring-1 focus:ring-pastel-purple border-white/5 bg-pastel-dark h-11 placeholder:text-secondary-text/40 px-4 text-sm font-normal" readonly="" type="text" value="~/Documents/Obsidian"/>
+<button class="px-5 py-2 bg-pastel-green text-pastel-dark hover:opacity-90 rounded-xl text-sm font-bold transition-colors">Select</button>
+</div>
+</label>
+</div>
+</div>
+<div class="bg-pastel-surface rounded-2xl border border-white/5 overflow-hidden">
+<div class="flex items-center gap-4 px-4 py-4 justify-between border-b border-border-dark">
+<div class="flex items-center gap-3">
+<div class="bg-pastel-dark p-2 rounded-xl size-11 flex items-center justify-center border border-white/5">
+<span class="material-symbols-outlined text-pastel-purple text-2xl">note_stack</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-semibold leading-none mb-1">Notion</p>
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-coral"></span>
+<p class="text-text-muted text-xs font-medium">Disconnected</p>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full w-9 h-9 bg-border-dark hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-pastel-purple text-2xl">settings</span>
+</button>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer ios-toggle" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-700 peer-focus:outline-none rounded-full toggle-bg after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full"></div>
+</label>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-4">
+<label class="flex flex-col w-full">
+<p class="text-xs font-semibold leading-normal pb-2 text-text-muted uppercase tracking-wider">API Token</p>
+<input class="form-input flex w-full min-w-0 flex-1 rounded-xl text-primary-text focus:ring-1 focus:ring-pastel-purple border-white/5 bg-pastel-dark h-11 placeholder:text-secondary-text/40 px-4 text-sm font-normal" placeholder="secret_..." type="password"/>
+</label>
+<label class="flex flex-col w-full">
+<p class="text-xs font-semibold leading-normal pb-2 text-text-muted uppercase tracking-wider">Database ID</p>
+<input class="form-input flex w-full min-w-0 flex-1 rounded-xl text-primary-text focus:ring-1 focus:ring-pastel-purple border-white/5 bg-pastel-dark h-11 placeholder:text-secondary-text/40 px-4 text-sm font-normal" placeholder="e.g. abc123def456..." type="text"/>
+</label>
+<button class="w-full mt-2 py-2.5 bg-pastel-purple text-pastel-dark hover:opacity-90 rounded-xl text-sm font-bold transition-colors">Configure Connection</button>
+</div>
+</div>
+<div class="bg-pastel-surface rounded-2xl border border-white/5 overflow-hidden">
+<div class="flex items-center gap-4 px-4 py-4 justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-pastel-dark p-2 rounded-xl size-11 flex items-center justify-center border border-white/5">
+<span class="material-symbols-outlined text-pastel-purple text-2xl">webhook</span>
+</div>
+<div class="flex flex-col justify-center">
+<p class="text-base font-semibold leading-none mb-1">Webhooks</p>
+<div class="flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-slate-500"></span>
+<p class="text-text-muted text-xs font-medium">Inactive</p>
+</div>
+</div>
+</div>
+<div class="shrink-0 flex items-center gap-3">
+<button class="flex items-center justify-center rounded-full w-9 h-9 bg-border-dark hover:bg-primary/20 transition-colors">
+<span class="material-symbols-outlined text-pastel-purple text-2xl">settings</span>
+</button>
+<label class="relative inline-flex items-center cursor-pointer">
+<input class="sr-only peer ios-toggle" type="checkbox" value=""/>
+<div class="w-11 h-6 bg-slate-700 peer-focus:outline-none rounded-full toggle-bg after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full"></div>
+</label>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="mt-2">
+<div class="flex items-center justify-between pb-4">
+<h3 class="text-base font-semibold leading-tight text-slate-300">Dead Letter Queue</h3>
+<button class="flex items-center gap-1.5 px-3 py-1.5 bg-primary/20 text-primary hover:bg-primary/30 rounded-lg text-xs font-bold transition-colors">
+<span class="material-symbols-outlined text-sm">refresh</span>
+                        RETRY ALL
+                    </button>
+</div>
+<div class="flex flex-col gap-3">
+<div class="bg-pastel-surface rounded-2xl border border-white/5 overflow-hidden">
+<div class="flex justify-between items-start">
+<p class="text-sm font-semibold text-slate-200">Weekly Team Sync</p>
+<span class="text-[10px] font-bold text-text-muted uppercase tracking-tighter">10:30 AM</span>
+</div>
+<div class="flex items-start gap-2 text-xs text-coral">
+<span class="material-symbols-outlined text-base mt-0.5">error_outline</span>
+<p class="leading-relaxed font-medium">Failed to export to Notion: Invalid API Token</p>
+</div>
+</div>
+<div class="bg-pastel-surface rounded-2xl border border-white/5 overflow-hidden">
+<div class="flex justify-between items-start">
+<p class="text-sm font-semibold text-slate-200">1:1 Project Review</p>
+<span class="text-[10px] font-bold text-text-muted uppercase tracking-tighter">Yesterday</span>
+</div>
+<div class="flex items-start gap-2 text-xs text-coral">
+<span class="material-symbols-outlined text-base mt-0.5">error_outline</span>
+<p class="leading-relaxed font-medium">Failed to export to Notion: Database ID not found</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<nav class="fixed bottom-0 left-0 right-0 bg-pastel-surface/95 backdrop-blur-md border-t border-white/10 z-50">
+<div class="flex justify-around items-center h-20 px-4">
+<a class="flex flex-col items-center justify-center w-full h-full gap-1 text-secondary-text active:opacity-70 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[24px]">mic</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Record</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full gap-1 text-secondary-text active:opacity-70 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[24px]">history</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">History</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full gap-1 text-primary-brand relative" href="#">
+<div class="absolute top-0 w-8 h-1 bg-primary-brand rounded-full"></div>
+<span class="material-symbols-outlined text-[24px]" style="font-variation-settings: 'FILL' 1;">hub</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Connect</span>
+</a>
+<a class="flex flex-col items-center justify-center w-full h-full gap-1 text-secondary-text active:opacity-70 transition-opacity" href="#">
+<span class="material-symbols-outlined text-[24px]">settings</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Settings</span>
+</a>
+</div>
+<div class="h-1.5 w-32 bg-slate-200 rounded-full mx-auto mb-2"></div>
+</nav>
+</div>
+</body></html>

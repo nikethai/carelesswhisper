@@ -1,0 +1,28 @@
+[
+  {
+    "id": "A0A1E5D1-88C5-45A4-B786-4C629A5577C9",
+    "meetingId": "6B79B52D-E473-4603-8F42-BE8CCFD2ED29",
+    "startMs": 0,
+    "endMs": 2100,
+    "speakerId": "spk_1",
+    "speakerName": null,
+    "language": "en",
+    "text": "Let's review the release timeline and owners.",
+    "confidence": 0.91,
+    "source": "whisper",
+    "isSilence": false
+  },
+  {
+    "id": "AC5DA12F-C9BA-4381-B475-B507CD3211DF",
+    "meetingId": "6B79B52D-E473-4603-8F42-BE8CCFD2ED29",
+    "startMs": 2200,
+    "endMs": 4200,
+    "speakerId": "spk_2",
+    "speakerName": null,
+    "language": "en",
+    "text": "Action item: draft the customer email by Friday.",
+    "confidence": 0.87,
+    "source": "whisper",
+    "isSilence": false
+  }
+]

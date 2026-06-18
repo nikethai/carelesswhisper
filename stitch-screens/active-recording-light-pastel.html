@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CarelessWhisper Active Recording - Icon Refined UI</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-25..0&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "pastel-dark": "#1e293b",
+                        "pastel-surface": "#ffffff",
+                        "primary-brand": "#4a90e1",
+                        "pastel-pink": "#ec4899",
+                        "pastel-purple": "#8b5cf6",
+                        "pastel-peach": "#f59e0b",
+                        "pastel-blue": "#3b82f6",
+                        "pastel-green": "#10b981",
+                        "primary-text": "#1e293b",
+                        "secondary-text": "#64748b"
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.75rem", "lg": "1rem", "xl": "1.25rem", "2xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }</script>
+<style type="text/tailwindcss">
+        :root {
+            --bg-dark: #0f0a14;
+            --surface-dark: #1a1421;
+        }
+        body {
+            background-color: var(--bg-dark);
+            min-height: 100dvh;
+        }
+        .waveform-gradient {
+            background: linear-gradient(180deg, #fbcfe8 0%, #c084fc 100%);
+        }
+        .glass-panel {
+            background: rgba(26, 20, 33, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .finish-glow {
+            box-shadow: 0 0 25px rgba(209, 250, 229, 0.4);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+        :root {
+            --bg-dark: #f8fafc;
+            --surface-dark: #ffffff;
+        }
+        body {
+            background-color: var(--bg-dark);
+            min-height: 100dvh;
+        }
+        .waveform-gradient {
+            background: linear-gradient(180deg, #4a90e1 0%, #8b5cf6 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .finish-glow {
+            box-shadow: 0 4px 20px rgba(16, 185, 129, 0.2);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="text-primary-text font-display flex flex-col antialiased" style="background-color: #f8fafc;">
+<div class="relative flex flex-col flex-1 w-full overflow-x-hidden">
+<header class="flex items-center px-4 h-16 justify-between border-b bg-pastel-surface sticky top-0 z-50 border-slate-200/60 shadow-sm">
+<button aria-label="Menu" class="flex size-10 items-center justify-center text-primary-text active:opacity-50 transition-opacity"><span class="material-symbols-outlined text-[24px] text-pastel-purple/80">menu</span></button>
+<div class="flex flex-col items-center">
+<h2 class="text-[15px] font-semibold tracking-tight text-slate-900">Design Sync</h2>
+<div class="flex items-center gap-1.5 mt-0.5">
+<span class="size-2 rounded-full bg-red-500 animate-pulse"></span>
+<span class="text-[12px] font-mono font-medium text-red-500 tabular-nums">15:23</span>
+</div>
+</div>
+<div class="flex items-center gap-1">
+<button aria-label="Share" class="flex size-10 items-center justify-center text-primary-text active:opacity-50 transition-opacity"><span class="material-symbols-outlined text-[24px] text-pastel-purple/80">ios_share</span></button>
+<button aria-label="Settings" class="flex size-10 items-center justify-center text-primary-text active:opacity-50 transition-opacity"><span class="material-symbols-outlined text-[24px] text-pastel-purple/80">settings</span></button>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto pb-44">
+<div class="p-6 bg-pastel-surface border-b flex flex-col justify-center items-center h-36 border-slate-100">
+<div class="flex items-center justify-center gap-1.5 h-16 w-full max-w-xs">
+<div class="w-1 waveform-gradient rounded-full h-1/4"></div>
+<div class="w-1 waveform-gradient rounded-full h-2/4"></div>
+<div class="w-1 waveform-gradient rounded-full h-3/4"></div>
+<div class="w-1 waveform-gradient rounded-full h-full"></div>
+<div class="w-1 waveform-gradient rounded-full h-5/6"></div>
+<div class="w-1 waveform-gradient rounded-full h-3/5"></div>
+<div class="w-1 waveform-gradient rounded-full h-4/5"></div>
+<div class="w-1 waveform-gradient rounded-full h-full"></div>
+<div class="w-1 waveform-gradient rounded-full h-2/3"></div>
+<div class="w-1 waveform-gradient rounded-full h-1/2"></div>
+<div class="w-1 waveform-gradient rounded-full h-4/5"></div>
+<div class="w-1 waveform-gradient rounded-full h-full"></div>
+<div class="w-1 waveform-gradient rounded-full h-3/4"></div>
+<div class="w-1 waveform-gradient rounded-full h-2/4"></div>
+<div class="w-1 waveform-gradient rounded-full h-1/4"></div>
+</div>
+</div>
+<div class="sticky top-[69px] bg-pastel-surface z-40 border-b border-slate-200/60 shadow-sm">
+<div class="flex px-2">
+<a class="flex flex-col items-center justify-center border-b-2 border-primary-brand text-primary-brand pb-3 pt-3 flex-1 font-semibold text-[11px] uppercase tracking-widest" href="#">Transcript</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-secondary-text pb-3 pt-3 flex-1 font-medium text-[11px] uppercase tracking-widest transition-colors" href="#">Insights</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-secondary-text pb-3 pt-3 flex-1 font-medium text-[11px] uppercase tracking-widest transition-colors" href="#">Speakers</a>
+</div>
+</div>
+<div class="flex flex-col gap-6 p-5">
+<div class="flex flex-col gap-2 items-start w-full">
+<div class="flex items-center gap-2 pl-1">
+<span class="size-2 rounded-full bg-pastel-peach"></span>
+<p class="text-pastel-peach text-[11px] font-bold uppercase tracking-wide">Sarah (Me)</p>
+<p class="text-secondary-text/60 text-[10px]">10:02 AM</p>
+</div>
+<div class="bg-amber-50 border border-amber-200/50 rounded-2xl rounded-tl-none p-4 max-w-[85%] shadow-sm"><p class="text-sm leading-relaxed text-slate-700">Alright, let's get started. The main goal for this sprint is to finalize the mobile UI for the active recording screen.</p></div>
+</div>
+<div class="flex flex-col gap-2 items-end w-full">
+<div class="flex items-center gap-2 pr-1 flex-row-reverse">
+<span class="size-2 rounded-full bg-pastel-blue"></span>
+<p class="text-pastel-blue text-[11px] font-bold uppercase tracking-wide flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">edit_note</span>
+                            Speaker 1
+                        </p>
+<p class="text-secondary-text/60 text-[10px]">10:03 AM</p>
+</div>
+<div class="bg-blue-50 border border-blue-200/50 rounded-2xl rounded-tr-none p-4 max-w-[85%] shadow-sm"><p class="text-sm leading-relaxed text-slate-700">Sounds good. I've been looking at the waveform animation, I think we should keep it simple and performant.</p></div>
+</div>
+<div class="flex flex-col gap-2 items-start w-full">
+<div class="flex items-center gap-2 pl-1">
+<span class="size-2 rounded-full bg-pastel-peach"></span>
+<p class="text-pastel-peach text-[11px] font-bold uppercase tracking-wide">Sarah (Me)</p>
+<p class="text-secondary-text/60 text-[10px]">10:04 AM</p>
+</div>
+<div class="bg-amber-50 border border-amber-200/50 rounded-2xl rounded-tl-none p-4 max-w-[85%] shadow-sm"><p class="text-sm leading-relaxed text-slate-700">Alright, let's get started. The main goal for this sprint is to finalize the mobile UI for the active recording screen.</p></div>
+</div>
+<div class="flex flex-col gap-2 items-end w-full">
+<div class="flex items-center gap-2 pr-1 flex-row-reverse">
+<span class="size-2 rounded-full bg-pastel-blue"></span>
+<p class="text-pastel-blue text-[11px] font-bold uppercase tracking-wide">Speaker 1</p>
+</div>
+<div class="bg-blue-50 border border-blue-200/50 rounded-2xl rounded-tr-none px-4 py-3 flex items-center gap-1.5 shadow-sm">
+<div class="w-1.5 h-1.5 bg-pastel-blue/40 rounded-full animate-pulse"></div>
+<div class="w-1.5 h-1.5 bg-pastel-blue/60 rounded-full animate-pulse [animation-delay:0.2s]"></div>
+<div class="w-1.5 h-1.5 bg-pastel-blue/80 rounded-full animate-pulse [animation-delay:0.4s]"></div>
+</div>
+</div>
+</div>
+</main>
+<div class="fixed bottom-0 left-0 right-0 bg-white/90 backdrop-blur-xl border-t border-slate-200 z-50">
+<div class="flex items-center justify-between gap-4 px-6 py-8 pb-10">
+<button aria-label="Pause Recording" class="flex size-14 shrink-0 items-center justify-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 hover:bg-slate-100 active:scale-90 transition-all shadow-sm"><span class="material-symbols-outlined text-[32px]">pause</span></button>
+<button class="flex-1 flex items-center justify-center gap-2 h-14 bg-emerald-500 text-white rounded-full font-bold finish-glow hover:bg-emerald-600 active:scale-95 transition-all shadow-lg px-6"><span class="material-symbols-outlined text-[24px]">auto_awesome</span><span class="text-[15px] font-bold uppercase tracking-[0.1em]">Summarize</span></button>
+<button aria-label="Stop Recording" class="flex size-14 shrink-0 items-center justify-center rounded-full bg-red-50 border border-red-100 text-red-500 hover:bg-red-100 active:scale-90 transition-all shadow-sm"><span class="material-symbols-outlined text-[32px]">stop</span></button>
+</div>
+<div class="h-1.5 w-32 bg-slate-200 rounded-full mx-auto mb-2"></div>
+</div>
+</div>
+</body></html>
